@@ -1,0 +1,10 @@
+export { Dashboard } from "./Dashboard";
+export { Login } from "./Login";
+export { Clients } from "./Clients";
+export { Reservations } from "./Reservations";
+export { Invoices } from "./Invoices";
+export { Expenses } from "./Expenses";
+export { Reports } from "./Reports";
+export { Settings } from "./Settings";
+export { Services } from "./Services";
+export { Testimonials } from "./Testimonials";

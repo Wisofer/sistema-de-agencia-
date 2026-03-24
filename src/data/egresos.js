@@ -1,0 +1,21 @@
+/** Egresos (demo ~3 meses, 18 registros). */
+export const mockEgresos = [
+  { id: "E1", date: "2024-12-02", concept: "Pago proveedor vuelos", amount: 2500, category: "Operativo" },
+  { id: "E2", date: "2024-12-05", concept: "Alquiler oficina", amount: 800, category: "Fijo" },
+  { id: "E3", date: "2024-12-10", concept: "Publicidad Facebook", amount: 150, category: "Marketing" },
+  { id: "E4", date: "2024-12-12", concept: "Seguros", amount: 320, category: "Fijo" },
+  { id: "E5", date: "2024-12-15", concept: "Servicios básicos", amount: 180, category: "Fijo" },
+  { id: "E6", date: "2024-12-18", concept: "Comisión bancaria", amount: 95, category: "Operativo" },
+  { id: "E7", date: "2024-12-22", concept: "Material de oficina", amount: 220, category: "Operativo" },
+  { id: "E8", date: "2025-01-03", concept: "Alquiler oficina", amount: 800, category: "Fijo" },
+  { id: "E9", date: "2025-01-08", concept: "Pago proveedor hoteles", amount: 3200, category: "Operativo" },
+  { id: "E10", date: "2025-01-12", concept: "Google Ads", amount: 280, category: "Marketing" },
+  { id: "E11", date: "2025-01-15", concept: "Seguros", amount: 320, category: "Fijo" },
+  { id: "E12", date: "2025-01-20", concept: "Mantenimiento equipo", amount: 450, category: "Operativo" },
+  { id: "E13", date: "2025-02-01", concept: "Alquiler oficina", amount: 800, category: "Fijo" },
+  { id: "E14", date: "2025-02-05", concept: "Publicidad Instagram", amount: 120, category: "Marketing" },
+  { id: "E15", date: "2025-02-10", concept: "Pago proveedor vuelos", amount: 4100, category: "Operativo" },
+  { id: "E16", date: "2025-02-14", concept: "Servicios básicos", amount: 195, category: "Fijo" },
+  { id: "E17", date: "2025-02-18", concept: "Capacitación personal", amount: 600, category: "Operativo" },
+  { id: "E18", date: "2025-02-20", concept: "Seguros", amount: 320, category: "Fijo" },
+];
